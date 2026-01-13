@@ -1,17 +1,17 @@
 #include <cstdlib>
 #include <iostream>
-using std::cout, std::endl;
+using namespace std;
 //  :)
-int prod(int a, int b) {
+double prod(double a, double b) {
     return a * b;
 }
 
 
 int main(int argc, char* argv[]) {
     if (argc < 3) {
-        std::cerr << "Usage: " << argv[0] << " <num1> <num2>" << std::endl;
+        std::cerr << "prod requires 2 arguments" << std::endl;
         return 1;
     }
-    std::cout << prod(std::atoi(argv[1]), std::atoi(argv[2])) << std::endl;
+    cout << argv[1] << " * " << argv[2]  << " = " << prod(stod(argv[1]), stod(argv[2])) << endl;
     return 0;
 }
